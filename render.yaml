@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bidding-bot
+    runtime: python
+    pythonVersion: 3.13
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bidding_bot.py
+    envVars:
+      - key: DISCORD_BOT_TOKEN
+        scope: run
